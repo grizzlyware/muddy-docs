@@ -47,6 +47,16 @@ Notes:
 - The element's default click behaviour is prevented, so links and forms don't navigate away.
 - Launchers are found when the embed initialises. Elements added later, for example by an AJAX update, are not picked up.
 
+### More than one embed on a page
+
+A launcher opens every embed on the page. If your page has more than one, for example your booking form and your shop, add `data-muddy-embed` with the embed's ID so the button opens only that embed:
+
+```html
+<button data-muddy-action="launch" data-muddy-embed="b63686ae-0000-0000-0000-000000000000">Visit our shop</button>
+```
+
+To find the embed's ID, look at the `src` of the `<script>` tag in its embed code. The ID is the part between `/embed/` and `.js`.
+
 ## Layout events
 
 ### muddy.mobile
@@ -205,7 +215,9 @@ Most analytics tools expect a number. Use `Number(d.price.total.amount)`, or `am
 
 **Nothing is firing.** Check the Muddy embed script is on the page and your listener is on `window`, not the iframe element or a `message` event.
 
-**My launch button does nothing.** Check the embed snippet is on the same page and the attribute is exactly `data-muddy-action="launch"`. The element must exist when the embed script runs, as elements added later are ignored.
+**My launch button does nothing.** Check the embed snippet is on the same page and the attribute is exactly `data-muddy-action="launch"`. The element must exist when the embed script runs, as elements added later are ignored. If the button has `data-muddy-embed`, check the ID matches the one in that embed's code.
+
+**My launch button opens two embeds.** A launcher without `data-muddy-embed` opens every embed on the page. Add it with the ID of the embed the button should open, as explained in [More than one embed on a page](#more-than-one-embed-on-a-page).
 
 **`muddy.full_screen` never reports `fullScreen: true` on desktop.** That's expected. Fullscreen is only used on mobile. On desktop, a launcher scrolls to the embed instead.
 
