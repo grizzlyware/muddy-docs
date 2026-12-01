@@ -74,7 +74,7 @@ Before you do, offer at least one offline method with instructions (see [Showing
 
 To take card payments again, turn **Offer to customers** back on for your Stripe account. Everything above goes back to how it was, including your shop.
 
-> Muddy Booking doesn't chase unpaid one-off bookings or cancel them for you, so keep an eye on what's outstanding. [Recurring bookings](recurring-bookings.md) can still be reminded and auto-cancelled if you've set that up, so record payments as soon as they arrive.
+Muddy Booking doesn't chase unpaid one-off bookings or cancel them for you, so keep an eye on what's outstanding. [Recurring bookings](recurring-bookings.md) can still be reminded and auto-cancelled if you've set that up, so record payments as soon as they arrive.
 
 ## Recording a payment
 
