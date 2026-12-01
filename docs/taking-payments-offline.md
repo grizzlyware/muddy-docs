@@ -25,10 +25,15 @@ Every account starts with **Bank transfer** and **Cash** payment methods. Custom
 
 1. Click **Settings** in the left-hand menu.
 2. Under **Payments**, click **Payment methods**.
-3. Click **Bank transfer**.
-4. In **Instructions**, add your bank details. Say which reference customers should use, such as their booking reference, so you can match the payment to the booking.
-5. Turn on **Offer to customers**.
+
+![The Payment methods page, listing Bank transfer, Cash, and the Stripe account](../screenshots/payment-methods-final-1796147542698.png)
+
+3. Click **Bank transfer** **(1)**.
+4. In **Instructions** **(1)**, add your bank details. Say which reference customers should use, such as their booking reference, so you can match the payment to the booking.
+5. Turn on **Offer to customers** **(2)**.
 6. Click **Save changes**.
+
+![The Bank transfer edit page, showing the Instructions field and Offer to customers switch](../screenshots/bank-transfer-edit-annotated-1796147508282.png)
 
 Do the same for any other method you want customers to see, such as **Cash** with where to leave it. To add a new method, click **Add** on the **Payment methods** page.
 
@@ -52,8 +57,10 @@ If you'd rather not take payments online at all, stop offering your Stripe accou
 1. Click **Settings** in the left-hand menu.
 2. Under **Payments**, click **Payment methods**.
 3. Click your Stripe account. It shows **Primary method for Stripe**.
-4. Turn off **Offer to customers**.
+4. Turn off **Offer to customers** **(1)**.
 5. Click **Save changes**.
+
+![The Stripe account edit page, showing the Offer to customers switch](../screenshots/stripe-edit-annotated-1796147535464.png)
 
 Before you do, offer at least one offline method with instructions (see [Showing customers your bank details](#showing-customers-your-bank-details)). Otherwise customers are only told to get in touch with you to arrange payment.
 
