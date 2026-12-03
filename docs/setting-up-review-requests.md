@@ -19,7 +19,7 @@ A few things to know before you start:
 
 - Each customer is only ever asked once by your business, no matter how many visits they have.
 - Only visits that actually went ahead are included. Cancelled bookings and visits that never started are ignored.
-- Customers who don't get your marketing emails are never sent a request. That includes customers who opted out, and, if you've switched on [Require marketing opt-in](setting-up-legal-documents.md#require-marketing-opt-in), customers who didn't opt in.
+- Customers who don't get your marketing emails are never sent a request. That includes customers who opted out, customers whose account is closed and, if you've switched on [Require marketing opt-in](setting-up-legal-documents.md#require-marketing-opt-in), customers who didn't opt in.
 - Messages go out between 9am and 8pm in your business's time zone. If the two-hour window falls after 8pm, the message is held until 10am the next morning.
 - When you first turn it on, it will only ask about visits from the last couple of days. It does not go back through your entire history.
 

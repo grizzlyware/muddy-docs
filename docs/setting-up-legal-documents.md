@@ -86,6 +86,7 @@ Either way:
 - Booking confirmations, reminders and order updates are always sent. They aren't marketing.
 - Every marketing email has an unsubscribe link.
 - Customers who are signed in and already get your marketing emails aren't asked again.
+- Customers whose account is closed don't get your marketing emails, even if they opted in.
 - Changing this doesn't change customers you already have.
 
 You can see whether a customer gets your marketing emails on their page in **Customers**.
