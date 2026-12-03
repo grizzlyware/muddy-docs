@@ -7,6 +7,7 @@ tags:
   - terms
   - privacy
   - policies
+  - marketing
 order: 30
 description: Learn how to configure your terms and conditions, privacy policy, and cancellation policy for your booking system.
 pinned: false
@@ -72,6 +73,22 @@ Switch on **Require acceptance** to make customers agree to the following before
 - Your [banned breeds policy](setting-up-banned-breeds.md), if you have one
 
 When it's off, customers can still read your policies but don't have to accept them.
+
+### Require marketing opt-in
+
+This sets how customers agree to your marketing emails, such as [review requests](setting-up-review-requests.md) and advisories to all your customers. Customers choose when they book, and when they check out in your shop. Both options are legal in the UK.
+
+- **Off** (the default): customers see "We may occasionally email you news and offers." with an **Opt out?** link. Customers who don't opt out get your marketing emails.
+- **On**: customers see an **Email me news and offers** switch, which starts off. Only customers who switch it on get your marketing emails.
+
+Either way:
+
+- Booking confirmations, reminders and order updates are always sent. They aren't marketing.
+- Every marketing email has an unsubscribe link.
+- Customers who are signed in and already get your marketing emails aren't asked again.
+- Changing this doesn't change customers you already have.
+
+You can see whether a customer gets your marketing emails on their page in **Customers**.
 
 ## Saving your changes
 

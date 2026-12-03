@@ -53,6 +53,7 @@ Here they can:
 - Enter a code in the **Discount or voucher code** box **(4)**. This works for discount codes, vouchers and gift cards. A delivery discount, such as free delivery, shows under **Delivery** once they've chosen their delivery at checkout.
 - Check a voucher's balance, with **Check voucher balance** **(5)**.
 - Pay straight away with Apple Pay or Google Pay, if their device supports it. With a voucher on the order, they use these on the payment step instead.
+- Choose whether to get your marketing emails, just above the Apple Pay and Google Pay buttons. See [Require marketing opt-in](setting-up-legal-documents.md#require-marketing-opt-in).
 - Click **Checkout** **(6)** to continue.
 
 ![The basket with two items, the order summary, the code box and the Checkout button](../screenshots/shop-i4-basket-1790362772415.png)
@@ -70,6 +71,10 @@ Customers fill in one page, then pay on the next.
 Customers enter their **First name**, **Last name**, **Email** and **Phone** **(1)**. Their receipt and updates go to the email address. The phone number is so you can contact them about the order.
 
 Customers don't need an account to buy. If they already have one, they can click **Already a customer? Sign in** **(2)**, and their details are filled in for them.
+
+### Marketing emails
+
+Customers choose whether to get your marketing emails. If they can pay with Apple Pay or Google Pay, the choice is just above those buttons, at the top of the checkout. Otherwise it's at the bottom of **Your details**. Any choice they made in the basket is kept. See [Require marketing opt-in](setting-up-legal-documents.md#require-marketing-opt-in).
 
 ![The Your details section of the checkout, with the Already a customer? Sign in link](../screenshots/shop-i6-your-details-1790339556543.png)
 
