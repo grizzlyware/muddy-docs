@@ -15,6 +15,7 @@
 - When automation is ON: Cancellation policy text area is hidden (automatically generated)
 - When automation is OFF: Manual cancellation policy text area is shown
 - **Require acceptance**: Toggle switch to require users to accept policies before booking, customer sign-up and shop checkout (only enforced when the business has at least one legal document)
+- **Require marketing opt-in**: Toggle switch, off by default. Off: customers get marketing (review requests, advisories to all customers) unless they click "Opt out?" at booking or shop checkout. On: customers get it only if they switch on "Email me news and offers". Booking and order emails are always sent. Changing it does not change existing customers.
 - All changes saved with single "Save" button
 
 ## Text Areas
